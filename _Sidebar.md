@@ -1,29 +1,29 @@
-# [Cinema Ticketing System](https://github.com/Hasretia/system-architecture-and-design/wiki)
+# [מערכת הזמנת כרטיסי קולנוע](Home)
 
-## Requirements & Specifications
-* [Requirements Table](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.1-requirements/requirements-table.md)
-* Use Cases
-  * [Use Case Diagram](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.2-use-case/diagrams/use-case-diagram.md)
-  * [Use Case Table](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.2-use-case/use-case-table.md)
-* Textual Specifications
-  * [1.3.1 Viewing Movie List](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.3-textual-specifications/1.3.1-viewing-movie-list.md)
-  * [1.3.2 Ticket Purchase](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.3-textual-specifications/1.3.2-ticket-purchase.md)
-  * [1.3.3 Ticket Return](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.3-textual-specifications/1.3.3-ticket-return.md)
-  * [1.3.4 Complaint Submission](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.3-textual-specifications/1.3.4-complaint-submission.md)
-  * [1.3.5 Price Change](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.3-textual-specifications/1.3.5-price-change.md)
-* Acceptance Tests
-  * [1.4.2 Viewing Movies List](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.4-acceptance-tests/1.4.2-viewing-movies-list.md)
-  * [1.4.3 Ticket Cancellation](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.4-acceptance-tests/1.4.3-ticket-cancellation.md)
-  * [1.4.4 Complaint Submission](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.4-acceptance-tests/1.4.4-complaint-submission.md)
-  * [1.4.5 Price Change](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/1/1.4-acceptance-tests/1.4.5-price-change.md)
+## דרישות ומפרטים
+* [טבלת דרישות](טבלת-דרישות)
+* תרחישי שימוש
+  * [דיאגרמת תרחישי שימוש](דיאגרמת-תרחישי-שימוש)
+  * [טבלת תרחישי שימוש](טבלת-תרחישי-שימוש)
+* מפרטים מילוליים
+  * [1.3.1 צפייה ברשימת סרטים](צפייה-ברשימת-סרטים)
+  * [1.3.2 רכישת כרטיס](רכישת-כרטיס)
+  * [1.3.3 החזרת כרטיס](החזרת-כרטיס)
+  * [1.3.4 הגשת תלונה](הגשת-תלונה)
+  * [1.3.5 שינוי מחיר](שינוי-מחיר)
+* בדיקות קבלה
+  * [1.4.2 בדיקת צפייה ברשימת סרטים](בדיקת-צפייה-ברשימת-סרטים)
+  * [1.4.3 בדיקת ביטול כרטיס](בדיקת-ביטול-כרטיס)
+  * [1.4.4 בדיקת הגשת תלונה](בדיקת-הגשת-תלונה)
+  * [1.4.5 בדיקת שינוי מחיר](בדיקת-שינוי-מחיר)
 
-## Design
-* [Class Table](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/2/diagrams/class-table.md)
+## תכנון
+* [טבלת מחלקות](טבלת-מחלקות)
 
-## Acceptance Tests
-* Image Flow
-  * [3.4.1 Viewing Movies List](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/3-acceptance-tests/3.4.1-viewing-movies-list.md)
-  * [3.4.2 Ticket Purchase](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/3-acceptance-tests/3.4.2-ticket-purchase.md)
-  * [3.4.3 Ticket Cancellation](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/3-acceptance-tests/3.4.3-ticket-cancellation.md)
-  * [3.4.4 Complaint Submission](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/3-acceptance-tests/3.4.4-complaint-submission.md)
-  * [3.4.5 Price Change](https://github.com/Hasretia/system-architecture-and-design/blob/main/docs/3-acceptance-tests/3.4.5-price-change.md)
+## בדיקות קבלה
+* תזרים תמונות
+  * [3.4.1 בדיקת צפייה ברשימת סרטים](בדיקת-צפייה-ברשימת-סרטים-תזרים)
+  * [3.4.2 בדיקת רכישת כרטיס](בדיקת-רכישת-כרטיס)
+  * [3.4.3 בדיקת ביטול כרטיס](בדיקת-ביטול-כרטיס-תזרים)
+  * [3.4.4 בדיקת הגשת תלונה](בדיקת-הגשת-תלונה-תזרים)
+  * [3.4.5 בדיקת שינוי מחיר](בדיקת-שינוי-מחיר-תזרים)
