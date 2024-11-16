@@ -3,7 +3,7 @@
 # טבלת UC
 
 | זיהוי | שם ה-UC | שחקנים ראשיים | תיאור קצר |
-|---:|---:|---:|---:|
+|---:|---:|---:|-----:|
 | SUC-1 | Reviewing the movie list | Person | הלקוח מעיין ברשימת הסרטים בקולנוע |
 | SUC-2 | Purchase a movie ticket | Casual User | הלקוח רוכש כרטיס לסרט שבחר מרשימת הסרטים |
 | SUC-3 | Purchase a link for home viewing | Casual User | לקוח רוכש קישור לצפייה ביתית |
