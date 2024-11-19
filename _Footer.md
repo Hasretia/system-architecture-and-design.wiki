@@ -1,8 +1,8 @@
 <div dir="rtl" align="center">
 
 ---
-[דף ראשי](Home) | [תיעוד](docs) | [עזרה](help)
+[דף ראשי](Home) | [תיעוד](https://github.com/Hasretia/system-architecture-and-design/tree/main/docs)
 
-<sub>© 2024 מערכת הזמנת כרטיסי קולנוע</sub>
+<sub>© 2024 MONKII TEAM</sub>
 
 </div>
